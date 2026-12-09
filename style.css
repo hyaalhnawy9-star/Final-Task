@@ -1,0 +1,48 @@
+
+body {
+    background-color: lightblue;
+    color: navy;
+    font-family: Arial;
+    font-size: 18px;
+    text-align: right;
+    line-height: 1.8;
+    margin: 20px;
+}
+
+h1 {
+    color: navy;
+    background-color: white;
+    font-size: 28px;
+    text-align: center;
+    padding: 15px;
+    border: 2px solid navy;
+}
+
+h2 {
+    color: blue;
+    background-color: white;
+    padding: 10px;
+    margin: 15px;
+}
+
+p {
+    background-color: white;
+    padding: 15px;
+    margin: 15px;
+    border: 1px solid navy;
+}
+
+img {
+    width: 300px;
+    border: 2px solid navy;
+}
+
+table {
+    width: 100%;
+    border: 1px solid navy;
+}
+
+th, td {
+    border: 1px solid navy;
+    padding: 10px;
+}
